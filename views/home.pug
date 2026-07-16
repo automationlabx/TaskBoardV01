@@ -1,7 +1,7 @@
 extends layout.pug
 
 block head
-  - var pageTitle = 'Welcome'
+  - var pageTitle = 'HELLO'
 
 block content
   section.home-page
@@ -11,7 +11,7 @@ block content
         li
           span.boardName #{board.boardName}
           span :&nbsp;
-          b.tasksCount #{board.tasks.length}
+          b.tasksCount #{board.tasks[2000]}
 
   div.home-page-icons
     a(href='/boards') 
@@ -23,6 +23,7 @@ block content
     a(href='/tasks/search')
       span.icon &#8981;
       span Search Tasks
-    a(href='/api')
+    // Disabled RESTful API link with no href and a disabled class
+    a(class='disabled') 
       span.icon &#9874;
       span RESTful API

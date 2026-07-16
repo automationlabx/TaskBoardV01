@@ -16,12 +16,10 @@ html
       ul
         li
           a(href='/') Home
-        li
-          a(href='/boards') Task Board
+        // The Task Board and Search links have been removed
         li 
-          a(href='/tasks/create') Create
-        li 
-          a(href='/tasks/search') Search
+          // Disabled Create link with no href and a disabled class
+          a(class='disabled') Create
 
     main
       if errMsg
@@ -29,4 +27,4 @@ html
       block content
     
     footer
-      div © 2021 - #{appName}
+      div © 1997 - #{appName}
